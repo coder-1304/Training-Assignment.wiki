@@ -1,0 +1,495 @@
+## Activity 1
+
+    Order Id: HWMDEMO1000
+    Order Status: Created
+    Order Items: any two products from catalog.
+    Order Items Status: Created
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - Visa 4111 1111 1111 1111
+    Billing Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+
+#### XML Data 
+``` xml
+<entity-engine-xml>     
+<OrderHeader 
+    orderId="HWDEMO1000" 
+    statusId="ORDER_CREATED" 
+    createdBy="marktailor" 
+    currencyUom="USD" 
+    entryDate="2024-01-25 12:08:41.485" 
+    grandTotal="1190.37" 
+    invoicePerShipment="Y" 
+    orderDate="2024-01-25 12:08:41.485" 
+    orderTypeId="SALES_ORDER" 
+    originFacilityId="WebStoreWarehouse" 
+    priority="2" 
+    productStoreId="9000" 
+    remainingSubTotal="107.37" 
+    salesChannelEnumId="WEB_SALES_CHANNEL" 
+    visitId="10321" 
+    webSiteId="WebStore"
+/> 
+
+<OrderItem 
+    orderId="HWDEMO1000" 
+    orderItemSeqId="00005" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="watch1" 
+    quantity="2" 
+    autoCancelDate="2024-02-24 12:08:42.332" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Fastrack Reflex Vox Digital Dial Unisex Watch With Silicone Strap" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_CREATED" 
+    unitPrice="130.000"
+/>
+
+<OrderItem 
+    orderId="HWDEMO1000" 
+    orderItemSeqId="00007" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Puma Cap" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="Test1" 
+    quantity="5.000000" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_CREATED" 
+    unitPrice="11.000"
+/> 
+
+
+<OrderRole 
+    orderId="HWDEMO1000" 
+    partyId="10001" 
+    roleTypeId="PLACING_CUSTOMER"
+/> 
+
+<PostalAddress 
+    address1="HotWax Media Inc." 
+    address2="136 S MAIN ST #A200" 
+    city="Salt Lake City" 
+    contactMechId="10020" 
+    countryGeoId="USA" 
+    postalCode="84101" 
+    stateProvinceGeoId="UT"
+/> 
+
+<OrderItemShipGroup 
+    carrierPartyId="UPS" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWDEMO1000" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+<OrderItemShipGroup 
+    carrierPartyId="UPS" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWDEMO1000" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+
+<OrderItemShipGroupAssoc 
+    orderId="HWDEMO1000" 
+    orderItemSeqId="00005" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderItemShipGroupAssoc 
+    orderId="HWDEMO1000" 
+    orderItemSeqId="00007" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="SHIPPING_LOCATION" 
+    orderId="HWDEMO1000"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="BILLING_LOCATION"  
+    orderId="HWDEMO1000"
+/>
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_SHIPPING" 
+    orderId="HWDEMO1000"
+/>
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_BILLING" 
+    orderId="HWDEMO1000"
+/>
+
+<OrderContactMech 
+    contactMechId="10021" 
+    contactMechPurposeTypeId="ORDER_EMAIL" 
+    orderId="HWDEMO1000"
+/>
+
+<OrderPaymentPreference 
+    createdByUserLogin="marktailor" 
+    maxAmount="2000.00" 
+    needsNsfRetry="N" 
+    orderId="HWDEMO1000" 
+    orderPaymentPreferenceId="10013" 
+    overflowFlag="Y" 
+    paymentMethodId="10000" 
+    paymentMethodTypeId="CREDIT_CARD" 
+    presentFlag="N" 
+    processAttempt="1" 
+    statusId="PAYMENT_AUTHORIZED" 
+    swipedFlag="N"
+/> 
+
+</entity-engine-xml>
+```
+
+### Result:
+**Image 1**
+![image](https://github.com/coder-1304/foundation/assets/121802518/0f82484c-d427-4b02-aa70-9d853bf734e9)
+
+
+ <br/> <br/> <br/> 
+**Image 2**
+![image](https://github.com/coder-1304/foundation/assets/121802518/1535b9c8-890f-4fe0-95f6-b4c234d4c59c)
+
+ <br/> <br/> <br/> 
+**Image 3**
+![image](https://github.com/coder-1304/foundation/assets/121802518/6f7d024d-8273-4ba4-96df-41c03028aacd)
+
+
+
+<br/> <br/> <br/> <br/>
+
+
+## Activity 2
+
+    Order Id: HWMDEMO1001
+    Order Status: Approved
+    Order Items: any two products from catalog.
+    Order Items Status: Approved
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT,USA
+    Zip: 84101
+    Phone: 877.736.4080
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - Discover
+    Billing Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+
+
+
+#### XML Data 
+``` xml
+<entity-engine-xml>     
+<OrderHeader 
+    orderId="HWDEMO1001" 
+    statusId="ORDER_APPROVED" 
+    createdBy="marktailor" 
+    currencyUom="USD" 
+    entryDate="2024-01-25 12:08:41.485" 
+    grandTotal="1190.37" 
+    invoicePerShipment="Y" 
+    orderDate="2024-01-25 12:08:41.485" 
+    orderTypeId="SALES_ORDER" 
+    originFacilityId="WebStoreWarehouse"
+    priority="2" 
+    productStoreId="9000" 
+    remainingSubTotal="107.37" 
+    salesChannelEnumId="WEB_SALES_CHANNEL" 
+    visitId="10321" 
+    webSiteId="WebStore"
+/> 
+
+<OrderItem 
+    orderId="HWDEMO1001" 
+    orderItemSeqId="00005" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="watch1" 
+    quantity="2" 
+    autoCancelDate="2024-02-24 12:08:42.332" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Fastrack Reflex Vox Digital Dial Unisex Watch With Silicone Strap" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_APPROVED" 
+    unitPrice="130.000"
+/>
+
+<OrderItem 
+    orderId="HWDEMO1001" 
+    orderItemSeqId="00007" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Puma Cap" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="Test1" 
+    quantity="5.000000" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_APPROVED" 
+    unitPrice="11.000"
+/> 
+
+<OrderRole 
+    orderId="HWDEMO1001" 
+    partyId="10001" 
+    roleTypeId="PLACING_CUSTOMER"
+/> 
+
+
+<OrderItemShipGroup 
+    carrierPartyId="UPS" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWDEMO1001" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+<OrderItemShipGroup 
+    carrierPartyId="UPS" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWDEMO1001" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+
+<OrderItemShipGroupAssoc 
+    orderId="HWDEMO1001" 
+    orderItemSeqId="00005" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderItemShipGroupAssoc 
+    orderId="HWDEMO1001" 
+    orderItemSeqId="00007" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="SHIPPING_LOCATION" 
+    orderId="HWDEMO1001"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="BILLING_LOCATION"  
+    orderId="HWDEMO1001"
+/>
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_SHIPPING" 
+    orderId="HWDEMO1001"
+/>
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_BILLING" 
+    orderId="HWDEMO1001"
+/>
+
+<OrderContactMech 
+    contactMechId="10021" 
+    contactMechPurposeTypeId="ORDER_EMAIL" 
+    orderId="HWDEMO1001"
+/>
+
+
+
+ <OrderPaymentPreference 
+    createdByUserLogin="marktailor" 
+    maxAmount="1068.09" 
+    needsNsfRetry="N" 
+    orderId="HWDEMO1001" 
+    orderPaymentPreferenceId="10014" 
+    overflowFlag="Y" 
+    paymentMethodId="10001" 
+    paymentMethodTypeId="CREDIT_CARD" 
+    presentFlag="N" 
+    processAttempt="1" 
+    statusId="PAYMENT_AUTHORIZED" 
+    swipedFlag="N"/> 
+
+</entity-engine-xml>
+```
+
+### Result:
+
+**Image 1**
+![image](https://github.com/coder-1304/foundation/assets/121802518/284224b0-585a-4c18-a349-164348074ed2)
+
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 2**
+![image](https://github.com/coder-1304/foundation/assets/121802518/975f5ec5-649e-4247-b9c7-1c89cc216862)
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 3**
+![image](https://github.com/coder-1304/foundation/assets/121802518/b4ade567-d68a-4ff8-8a56-1e9075bf5ad3)
+
+
+ <br/> <br/> <br/> <br/>
+
+
+## Activity 3
+
+
+    Order Id: HWMDEMO1001
+    Order Status: Cancelled
+    Order Items: any two products from catalog.
+    Order Items Status: Cancelled
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: FEDEX Ground
+    Billing Method: COD
+    Billing Address:
+    HotWax Media Inc.
+    136 S MAIN ST #A200
+    Salt Lake City, UT, USA
+    Zip: 84101
+    Phone: 877.736.4080
+
+#### XML Data 
+``` xml
+
+```
+
+### Result:
+
+**Image 1**
+
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 2**
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 3**
+
+
+ <br/> <br/> <br/> <br/>
+
+
+
+## Activity 4
+
+    Order Id: HWMDEMO1001
+    Order Status: Completed
+    Order Items: any two products from catalog.
+    Order Items Status: Completed
+    Customer Name: Mark Tailor
+    Shipping Address:
+    HotWax Media Inc.
+    307 W 200 S
+    Suite 4003
+    Salt Lake City, UT
+    Zip: 84101
+    Phone: 888.405.2667
+    Email Address: mark.tailor@hotwaxmedia.com
+    Shipping Method: UPS Ground
+    Billing Method: Credit Card - AMEX
+    Billing Address:
+    HotWax Media Inc.
+    307 W 200 S
+    Suite 4003
+    Salt Lake City, UT
+    Zip: 84101
+    Phone: 888.405.2667
+
+    OrderShipment:
+
+    shipmentId: HwmDemo1000
+
+
+#### XML Data 
+``` xml
+
+```
+
+### Result:
+
+**Image 1**
+
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 2**
+
+
+ <br/> <br/> <br/> 
+ 
+**Image 3**
+
+
+ <br/> <br/> <br/> <br/>
+
+
