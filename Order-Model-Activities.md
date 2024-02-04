@@ -284,6 +284,13 @@
     unitPrice="11.000"
 /> 
 
+<OrderStatus 
+    orderId="HWMDEMO1001" 
+    orderStatusId="2501" 
+    statusDatetime="2024-02-02 16:49:27.392" 
+    statusId="ORDER_APPROVED" 
+/>
+
 <OrderRole 
     orderId="HWDEMO1001" 
     partyId="10001" 
@@ -423,23 +430,196 @@
 
 #### XML Data 
 ``` xml
+<entity-engine-xml> 
+<OrderHeader 
+    orderId="HWMDEMO1002" 
+    statusId="ORDER_CANCELLED" 
+    createdBy="marktailor" 
+    currencyUom="USD" 
+    entryDate="2024-01-25 12:08:41.485" 
+    grandTotal="1190.37" 
+    invoicePerShipment="Y" 
+    orderDate="2024-01-25 12:08:41.485" 
+    orderTypeId="SALES_ORDER" 
+    originFacilityId="WebStoreWarehouse" 
+    priority="2" 
+    productStoreId="9000" 
+    remainingSubTotal="107.37" 
+    salesChannelEnumId="WEB_SALES_CHANNEL" 
+    visitId="10321" 
+    webSiteId="WebStore"
+/> 
 
+<OrderItem 
+    orderId="HWMDEMO1002" 
+    orderItemSeqId="00005" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="watch1" 
+    quantity="2" 
+    autoCancelDate="2024-02-24 12:08:42.332" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Fastrack Reflex Vox Digital Dial Unisex Watch With Silicone Strap" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_CANCELLED" 
+    unitPrice="130.000"
+/>
+
+<OrderItem 
+    orderId="HWMDEMO1002" 
+    orderItemSeqId="00007" 
+    changeByUserLoginId="johnhays" 
+    correspondingPoId="" 
+    isModifiedPrice="N" 
+    isPromo="N" 
+    itemDescription="Puma Cap" 
+    orderItemTypeId="PRODUCT_ORDER_ITEM" 
+    prodCatalogId="Clothing" 
+    productId="Test1" 
+    quantity="5.000000" 
+    selectedAmount="0.000000" 
+    statusId="ITEM_CANCELLED" 
+    unitPrice="11.000"
+/> 
+
+
+<OrderRole 
+    orderId="HWMDEMO1002" 
+    partyId="10001" 
+    roleTypeId="PLACING_CUSTOMER"
+/> 
+
+<PostalAddress 
+    address1="HotWax Media Inc." 
+    address2="136 S MAIN ST #A200" 
+    city="Salt Lake City" 
+    contactMechId="10020" 
+    countryGeoId="USA" 
+    postalCode="84101" 
+    stateProvinceGeoId="UT"
+/> 
+
+<OrderItemShipGroup 
+    carrierPartyId="FEDEX" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWMDEMO1002" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+<OrderItemShipGroup 
+    carrierPartyId="FEDEX" 
+    carrierRoleTypeId="CARRIER" 
+    contactMechId="10014" 
+    isGift="N" 
+    maySplit="N" 
+    orderId="HWMDEMO1002" 
+    shipGroupSeqId="00021" 
+    shipmentMethodTypeId="GROUND" 
+/> 
+
+<OrderItemShipGroupAssoc 
+    orderId="HWMDEMO1002" 
+    orderItemSeqId="00005" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderItemShipGroupAssoc 
+    orderId="HWMDEMO1002" 
+    orderItemSeqId="00007" 
+    quantity="5.000000" 
+    shipGroupSeqId="00021"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="SHIPPING_LOCATION" 
+    orderId="HWMDEMO1002"
+/>
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_SHIPPING" 
+    orderId="HWMDEMO1002"
+/>
+
+<OrderContactMech 
+    contactMechId="10020" 
+    contactMechPurposeTypeId="BILLING_LOCATION"  
+    orderId="HWMDEMO1002"
+/>
+
+
+<OrderContactMech 
+    contactMechId="10023" 
+    contactMechPurposeTypeId="PHONE_BILLING" 
+    orderId="HWMDEMO1002"
+/>
+
+<OrderContactMech 
+    contactMechId="10021" 
+    contactMechPurposeTypeId="ORDER_EMAIL" 
+    orderId="HWMDEMO1002"
+/>
+
+<OrderPaymentPreference 
+    createdByUserLogin="marktailor" 
+    maxAmount="2000.00" 
+    needsNsfRetry="N" 
+    orderId="HWMDEMO1002" 
+    orderPaymentPreferenceId="10013" 
+    overflowFlag="Y" 
+    paymentMethodId="10000" 
+    paymentMethodTypeId="CREDIT_CARD" 
+    presentFlag="N" 
+    processAttempt="1" 
+    statusId="PAYMENT_AUTHORIZED" 
+    swipedFlag="N"
+/> 
+
+<OrderRole 
+    orderId="HWMDEMO1002" 
+    partyId="10001" 
+    roleTypeId="PLACING_CUSTOMER"
+/> 
+
+<OrderPaymentPreference 
+    orderId="HWMDEMO1002" 
+    createdByUserLogin="marktailor" 
+    maxAmount="1370.64" 
+    orderPaymentPreferenceId="10000" 
+    overflowFlag="N" 
+    paymentMethodTypeId="EXT_COD" 
+    presentFlag="N" 
+    statusId="PAYMENT_NOT_RECEIVED" 
+    swipedFlag="N"
+/> 
+
+</entity-engine-xml>
 ```
 
 ### Result:
 
-**Image 1**
+![image](https://github.com/coder-1304/Training-Assignment/assets/121802518/6079f1a0-7935-4282-9e71-56dedd1ad46a)
 
 
-
- <br/> <br/> <br/> 
- 
-**Image 2**
 
 
  <br/> <br/> <br/> 
  
-**Image 3**
+![image](https://github.com/coder-1304/Training-Assignment/assets/121802518/a223015b-3ae5-4302-9bba-88e232165e7f)
+
+
+ <br/> <br/> <br/> 
+ 
+![image](https://github.com/coder-1304/Training-Assignment/assets/121802518/15edbba9-cd81-4f37-bdd1-12ac1bd2b501)
+
 
 
  <br/> <br/> <br/> <br/>
