@@ -78,6 +78,13 @@
     unitPrice="11.000"
 /> 
 
+<OrderStatus 
+    orderId="HWMDEMO1000" 
+    orderStatusId="2500" 
+    statusDatetime="2024-02-02 16:49:27.392" 
+    statusId="ORDER_CREATED" 
+/>
+
 
 <OrderRole 
     orderId="HWDEMO1000" 
